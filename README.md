@@ -13,3 +13,5 @@ My code from the [ProgrammingAdvices](https://programmingadvices.com) roadmap by
 | `Course15SQL`, `Course17SQLProjects` | Database Levels 1 and 2 | SQL queries and five database projects: a clinic, a library, a karate club, car rental and an online store |
 | `Course18C#SQL` | C# with SQL Server (ADO.NET) | Data access lessons and a first three-tier project |
 | `Libraries`, `Files` | | Header libraries and data files shared across courses |
+
+The course's own PDFs (slides and project requirement sheets) are not included; they belong to the course.
